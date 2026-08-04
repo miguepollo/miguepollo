@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Miguepollo.
-- 🌱 I’m currently learning C.
+- 🌱 I’m currently learning C#.
 - 📫 How to reach me: miguelgarciapel@gmail.com or miguelgarciapel@protonmail.com
 - 😀 Currently working on My-ttgo-watch and in Nostr-notifier
 
