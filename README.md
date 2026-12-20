@@ -2,7 +2,6 @@
 
 Most of my public work is on **ESP32 hardware** and **Linux desktop tooling**, with some side projects around **Nostr** and local AI. I'm currently learning **C#**.
 
-- 📚 Learning **C#**
 ## 🧰 Stack
 
 - **Languages:** C, C++, Python, Rust, Go, JavaScript/TypeScript, QML, C# (learning)
@@ -15,13 +14,11 @@ Most of my public work is on **ESP32 hardware** and **Linux desktop tooling**, w
 |---|---|---|
 | [My-TTGO-Watch](https://github.com/miguepollo/My-TTGO-Watch) *(fork)* | ESP32 smartwatch GUI, adapted for the T-Watch S3 | C |
 | [Nostr-Notifier](https://github.com/miguepollo/Nostr-Notifier) | Shows private and public Nostr messages on a TTGO T-Display S3 | C |
-| [Cardputer-Firmware](https://github.com/miguepollo/Cardputer-Firmware) | Firmware for the M5Stack Cardputer | C++ |
 | [OWM_EPD47_epaper](https://github.com/miguepollo/OWM_EPD47_epaper) | Weather and battery display on a LilyGO 4.7" e-paper | C |
 | [k55-rgb](https://github.com/miguepollo/k55-rgb) | Linux daemon and CLI for the Corsair K55 CORE TKL lighting, no iCUE needed | Python |
 | [k55-rgb-omarchy](https://github.com/miguepollo/k55-rgb-omarchy) | Omarchy bar icon to control k55-rgb | Python |
 | [omarchy-yt-quick-stats](https://github.com/miguepollo/omarchy-yt-quick-stats) | YouTube channel stats in the Omarchy bar | QML |
 | [nexusOS](https://github.com/miguepollo/nexusOS) | Local command center for a Linux desktop | Python |
-| [Asistente-Virtual-Kubik](https://github.com/miguepollo/Asistente-Virtual-Kubik) | Offline voice assistant for the Orange Pi 5 Ultra | Python |
 | [llmchat](https://github.com/miguepollo/llmchat) | Native chat client for OpenAI-compatible APIs | Rust |
 
 ## 📫 Contact & links
