@@ -2,12 +2,7 @@
 
 Most of my public work is on **ESP32 hardware** and **Linux desktop tooling**, with some side projects around **Nostr** and local AI. I'm currently learning **C#**.
 
-## 🌱 Currently
-
 - 📚 Learning **C#**
-- ⌚ Working on [My-TTGO-Watch](https://github.com/miguepollo/My-TTGO-Watch), my fork of sharandac's MY_TTGO_WATCH for the LilyGO T-Watch S3
-- 📟 Working on [Nostr-Notifier](https://github.com/miguepollo/Nostr-Notifier), a device that shows your Nostr messages on a TTGO T-Display S3
-
 ## 🧰 Stack
 
 - **Languages:** C, C++, Python, Rust, Go, JavaScript/TypeScript, QML, C# (learning)
